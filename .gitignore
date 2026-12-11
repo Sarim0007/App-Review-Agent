@@ -1,0 +1,20 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local runs (demo runs in data/demo ARE committed)
+data/runs/
+data/live_counter.json
+data/cache/
+# Private test data (e.g. company app exports): never commit
+data/dev_fixtures/
+
+# local AI tool settings
+.claude/
+.agents/
